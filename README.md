@@ -1,5 +1,4 @@
 [![Build Status](https://github.com/sirn-se/phrity-datetime/actions/workflows/acceptance.yml/badge.svg)](https://github.com/sirn-se/phrity-datetime/actions)
-[![Coverage Status](https://coveralls.io/repos/github/sirn-se/phrity-datetime/badge.svg?branch=main)](https://coveralls.io/github/sirn-se/phrity-datetime?branch=main)
 
 # Introduction
 
