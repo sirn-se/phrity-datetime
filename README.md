@@ -68,4 +68,5 @@ $range_1->getPeriod($interval); // -> DatePeriod, intervals between start and en
 
 | Version | PHP | |
 | --- | --- | --- |
+| `1.1` | `^8.1` | - |
 | `1.0` | `^7.4\|^8.0` | DateTime Range class |
