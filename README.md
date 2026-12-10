@@ -1,5 +1,4 @@
 [![Build Status](https://github.com/sirn-se/phrity-datetime/actions/workflows/acceptance.yml/badge.svg)](https://github.com/sirn-se/phrity-datetime/actions)
-[![Coverage Status](https://coveralls.io/repos/github/sirn-se/phrity-datetime/badge.svg?branch=main)](https://coveralls.io/github/sirn-se/phrity-datetime?branch=main)
 
 # Introduction
 
@@ -69,4 +68,5 @@ $range_1->getPeriod($interval); // -> DatePeriod, intervals between start and en
 
 | Version | PHP | |
 | --- | --- | --- |
+| `1.1` | `^8.1` | - |
 | `1.0` | `^7.4\|^8.0` | DateTime Range class |
